@@ -30,7 +30,7 @@ dependencies = ["mcp>=1.2.0"]
 
 [project.urls]
 Homepage = "https://meok.ai"
-Repository = "https://github.com/CSOAI-ORG/meok-fria-generator-mcp"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-fria-generator-mcp"
 Issues = "https://github.com/CSOAI-ORG/meok-fria-generator-mcp/issues"
 Documentation = "https://meok.ai/docs"
 
